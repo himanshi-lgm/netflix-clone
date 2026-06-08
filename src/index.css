@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #111;
+  color: white;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+.navbar {
+  background-color: #000;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #e50914;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  cursor: pointer;
+}
+
+.nav-links p {
+  transition: 0.3s;
+}
+
+.nav-links p:hover {
+  color: #e50914;
+}
+
+.banner {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1552820728-8ac41f1ce891?w=1200&h=400') center/cover no-repeat;
+  color: white;
+  object-fit: contain;
+  height: 448px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px;
+}
+
+.banner h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+.banner-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.banner-buttons button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: rgba(255,255,255,0.7);
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.banner-buttons button:hover {
+  background-color: rgba(255,255,255,0.4);
+}
+
+.row {
+  margin-left: 50px;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.row h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.row-posters {
+  display: flex;
+  gap: 10px;
+  overflow-x: scroll;
+  padding-bottom: 20px;
+}
+
+.row-posters img {
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.row-posters img:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,161 @@
+.login-page {
+  min-height: 100vh;
+  background: #f3f3f3;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.login-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 40px;
+}
+
+.login-logo {
+  width: 180px;
+}
+
+.login-signin-btn {
+  background: transparent;
+  border: none;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+/* Login Box */
+.login-container {
+  width: 450px;
+
+  margin: 50px auto;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.login-container h1 {
+  font-size: 55px;
+  line-height: 1.2;
+
+  font-weight: 700;
+
+  color: black;
+}
+
+.login-container p {
+  font-size: 22px;
+
+  color: #444;
+}
+
+.login-container input {
+  padding: 18px;
+
+  font-size: 20px;
+
+  border: 1px solid gray;
+
+  border-radius: 4px;
+
+  outline: none;
+}
+
+/* Small Text */
+.message {
+  text-align: center;
+
+  font-size: 18px !important;
+
+  color: #555 !important;
+}
+
+/* Red Button */
+.code-btn {
+  background: red;
+
+  color: white;
+
+  border: none;
+
+  padding: 18px;
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+}
+
+/* Gray Button */
+.password-btn {
+  background: #d3d3d3;
+
+  border: none;
+
+  padding: 18px;
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+}
+
+.login-container h3 {
+  text-align: center;
+
+  color: #555;
+
+  font-weight: normal;
+}
+
+/* Remember */
+.remember {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  font-size: 20px;
+}
+
+.remember input {
+  width: 20px;
+  height: 20px;
+}
+
+/* Signup */
+.login-container h4 {
+  font-size: 26px;
+
+  font-weight: normal;
+
+  color: #333;
+}
+
+.login-container h4 span {
+  font-weight: bold;
+
+  color: black;
+
+  cursor: pointer;
+}
+
+/* Bottom Text */
+.login-container small {
+  color: #555;
+
+  font-size: 16px;
+
+  line-height: 1.5;
+}
