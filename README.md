@@ -1,70 +1,64 @@
-# Getting Started with Create React App
+# Netflix Clone (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A small React Netflix-style clone bootstrapped with Create React App.
 
-## Available Scripts
+**Tech stack:** React, react-router, react-scripts
 
-In the project directory, you can run:
+**Project layout**
+- `src/` — source files
+- `public/` — static public files
+- `build/` — production build output (created by `npm run build`)
 
-### `npm start`
+**Prerequisites**
+- Node.js 18+ and npm
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**Install**
+```bash
+npm install
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Run locally (development)**
+```bash
+npm start
+```
 
-### `npm test`
+Open http://localhost:3000
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**Build (production)**
+```bash
+npm run build
+```
 
-### `npm run build`
+This produces a `build/` folder ready to be deployed.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Deploy to Vercel (recommended)**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Option A — Vercel CLI (quick):
+```bash
+npm i -g vercel
+vercel login
+cd path/to/project
+vercel --prod
+```
+During the interactive prompts set the build command to `npm run build` and the output directory to `build` if asked.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Option B — GitHub + Vercel Dashboard:
+- Push your repo to GitHub.
+- Import the repository in the Vercel dashboard.
+- Set the **Build Command** to `npm run build` and **Output Directory** to `build` (Vercel usually detects this automatically for Create React App).
 
-### `npm run eject`
+I added a `vercel.json` rewrite so SPA routing serves `index.html`:
+- See [vercel.json](vercel.json#L1) in project root.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**Scripts**
+- `npm start` — run dev server
+- `npm run build` — create production build
+- `npm test` — run tests
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+**Notes & troubleshooting**
+- If using client-side routing, ensure Vercel rewrite is present (already added).
+- If static assets are missing after deploy, double-check `homepage` in `package.json` (not required for SPA on Vercel).
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+If you want, I can:
+- Push these changes to your GitHub repo, or
+- Run an interactive deploy with your Vercel account now.
