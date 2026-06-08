@@ -21,7 +21,7 @@ function Footer() {
         </div>
 
         <div className="footer-column">
-          <a href="/">Help Centre</a>
+          <a href="/">Help Centre</a>git add
           <a href="/">Jobs</a>
           <a href="/">Cookie Preferences</a>
           <a href="/">Legal Notices</a>
@@ -31,7 +31,7 @@ function Footer() {
           <a href="/">Account</a>
           <a href="/">Ways to Watch</a>
           <a href="/">Corporate Information</a>
-          <a href="/">Only on Netflix</a>
+          <a href="/">Only on watchxone-ui</a>
         </div>
 
         <div className="footer-column">
@@ -51,7 +51,7 @@ function Footer() {
       </div>
 
       {/* BOTTOM TEXT */}
-      <p className="footer-country">Netflix India</p>
+      <p className="footer-country">watchxone-ui India</p>
 
       <p className="footer-note">
         This page is protected by Google reCAPTCHA to ensure

@@ -22,8 +22,8 @@ function Banner() {
         <div className="navbar">
           <img
             className="logo"
-            src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
-            alt="Netflix Logo"
+            src="https://via.placeholder.com/150?text=watchxone-ui"
+            alt="watchxone-ui Logo"
           />
           <div className="navbar-right">
             <div className="language-box">

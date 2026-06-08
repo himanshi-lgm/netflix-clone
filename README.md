@@ -1,6 +1,6 @@
-# Netflix Clone (React)
+# watchxone-ui (React)
 
-A small React Netflix-style clone bootstrapped with Create React App.
+A small React watchxone-ui-style clone bootstrapped with Create React App.
 
 **Tech stack:** React, react-router, react-scripts
 

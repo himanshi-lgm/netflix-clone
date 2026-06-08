@@ -10,8 +10,8 @@ function Login() {
 
         <img
           className="login-logo"
-          src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
-          alt="Netflix"
+          src="https://via.placeholder.com/150?text=watchxone-ui"
+          alt="watchxone-ui"
         />
 
         <button className="login-signin-btn">
@@ -24,7 +24,7 @@ function Login() {
       <div className="login-container">
 
         <h1>
-          Welcome back! Joining Netflix is easy.
+          Welcome back! Joining watchxone-ui is easy.
         </h1>
 
         <p>
@@ -59,7 +59,7 @@ function Login() {
         </div>
 
         <h4>
-          New to Netflix? <span>Sign up now.</span>
+          New to watchxone-ui? <span>Sign up now.</span>
         </h4>
 
         <small>

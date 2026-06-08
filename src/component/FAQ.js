@@ -7,27 +7,27 @@ function FAQ() {
 
   const faqs = [
     {
-      question: "What is Netflix?",
+      question: "What is watchxone-ui?",
       answer:
-        "Netflix is a streaming service that offers movies, TV shows, anime and more on thousands of internet-connected devices.",
+        "watchxone-ui is a streaming service that offers movies, TV shows, anime and more on thousands of internet-connected devices.",
     },
 
     {
-      question: "How much does Netflix cost?",
+      question: "How much does watchxone-ui cost?",
       answer:
-        "Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device for one fixed monthly fee.",
+        "Watch watchxone-ui on your smartphone, tablet, Smart TV, laptop, or streaming device for one fixed monthly fee.",
     },
 
     {
       question: "Where can I watch?",
       answer:
-        "Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web.",
+        "Watch anywhere, anytime. Sign in with your watchxone-ui account to watch instantly on the web.",
     },
 
     {
       question: "How do I cancel?",
       answer:
-        "Netflix is flexible. There are no annoying contracts and no commitments.",
+        "watchxone-ui is flexible. There are no annoying contracts and no commitments.",
     },
   ];
 
